@@ -1,1 +1,10 @@
-[]
+[
+    {
+        "id": 1796100640615,
+        "veiculo": "20150",
+        "data_abertura": "01/12/2026",
+        "hora_abertura": "01h",
+        "data_fechamento": null,
+        "hora_fechamento": null
+    }
+]
