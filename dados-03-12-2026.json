@@ -302537,11 +302537,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T22:59:27",
+        "Hora Validador": "2026-12-03T23:20:32",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302553,15 +302553,15 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:53",
+        "Hora Validador": "2026-12-03T23:26:34",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
-        "Linha": "",
+        "Linha": "361TRO-FCO. MORATO(Pq. 120) - SP(Term. Barra Funda)",
         "Prefixo": "22123",
         "Situação Veículo": "Operando",
         "Número do AVL": "58409",
@@ -302569,11 +302569,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:00",
+        "Hora Validador": "2026-12-03T23:26:30",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302585,11 +302585,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:01",
+        "Hora Validador": "2026-12-03T23:26:32",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302601,11 +302601,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T22:55:17",
+        "Hora Validador": "2026-12-03T23:12:22",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302615,13 +302615,13 @@
         "Número do AVL": "55092",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 27h3min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 27h23min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:24",
+        "Hora Validador": "2026-12-03T23:26:30",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302631,13 +302631,13 @@
         "Número do AVL": "55042",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 12h21min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 12h41min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:16",
+        "Hora Validador": "2026-12-03T23:26:17",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302649,11 +302649,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:35",
+        "Hora Validador": "2026-12-03T23:26:41",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302665,11 +302665,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:58",
+        "Hora Validador": "2026-12-03T23:26:28",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302681,11 +302681,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:44",
+        "Hora Validador": "2026-12-03T23:26:13",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302697,11 +302697,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:54",
+        "Hora Validador": "2026-12-03T23:26:23",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302713,11 +302713,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:48",
+        "Hora Validador": "2026-12-03T23:26:23",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302727,13 +302727,13 @@
         "Número do AVL": "57787",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 48h23min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 48h43min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:01:19",
+        "Hora Validador": "2026-12-03T23:22:26",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302745,11 +302745,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:05",
+        "Hora Validador": "2026-12-03T23:26:34",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302761,11 +302761,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:07",
+        "Hora Validador": "2026-12-03T23:26:36",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302777,11 +302777,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:57",
+        "Hora Validador": "2026-12-03T23:26:27",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302793,11 +302793,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:33",
+        "Hora Validador": "2026-12-03T23:26:34",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302807,13 +302807,13 @@
         "Número do AVL": "56586",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 21h42min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 22h2min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:49",
+        "Hora Validador": "2026-12-03T23:25:49",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302825,11 +302825,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:15",
+        "Hora Validador": "2026-12-03T23:25:15",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302839,13 +302839,13 @@
         "Número do AVL": "57338",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h15min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 2h34min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:03",
+        "Hora Validador": "2026-12-03T23:26:02",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302857,11 +302857,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:52",
+        "Hora Validador": "2026-12-03T23:26:23",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302873,11 +302873,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:54",
+        "Hora Validador": "2026-12-03T23:26:25",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302887,13 +302887,13 @@
         "Número do AVL": "56704",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 14h24min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 14h43min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T22:57:07",
+        "Hora Validador": "2026-12-03T23:17:06",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302905,11 +302905,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:58",
+        "Hora Validador": "2026-12-03T23:26:27",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302921,15 +302921,15 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:54",
+        "Hora Validador": "2026-12-03T23:25:53",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
-        "Linha": "",
+        "Linha": "216TRO-FCO. MORATO (Jd. Alegria)-FRANCO DA ROCHA (centro)",
         "Prefixo": "22147",
         "Situação Veículo": "Operando",
         "Número do AVL": "59348",
@@ -302937,11 +302937,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:48",
+        "Hora Validador": "2026-12-03T23:26:22",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302951,13 +302951,13 @@
         "Número do AVL": "7034",
         "Fabricante": "Quanta Plus",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 11h55min",
+        "Não Conformidade": "Veículo sem GPS válido 1h0min",
         "GPS Status": "1",
         "Hora Validador": "2026-12-03T11:02:38",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302967,13 +302967,13 @@
         "Número do AVL": "58677",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 7h42min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 8h2min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T22:53:56",
+        "Hora Validador": "2026-12-03T23:14:56",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -302983,13 +302983,13 @@
         "Número do AVL": "57497",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h4min",
+        "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:12",
+        "Hora Validador": "2026-12-03T23:26:19",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303001,11 +303001,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:57",
+        "Hora Validador": "2026-12-03T23:26:28",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303017,11 +303017,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:58",
+        "Hora Validador": "2026-12-03T23:26:29",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303033,11 +303033,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T22:57:15",
+        "Hora Validador": "2026-12-03T23:18:16",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303049,11 +303049,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:59",
+        "Hora Validador": "2026-12-03T23:25:59",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303065,11 +303065,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:58",
+        "Hora Validador": "2026-12-03T23:26:33",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303081,11 +303081,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:49",
+        "Hora Validador": "2026-12-03T23:26:19",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303097,11 +303097,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:44",
+        "Hora Validador": "2026-12-03T23:25:44",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303113,11 +303113,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:04",
+        "Hora Validador": "2026-12-03T23:26:39",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303129,11 +303129,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T22:56:21",
+        "Hora Validador": "2026-12-03T23:17:22",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303143,13 +303143,13 @@
         "Número do AVL": "60233",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h46min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 3h5min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:40",
+        "Hora Validador": "2026-12-03T23:25:45",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303161,11 +303161,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:04",
+        "Hora Validador": "2026-12-03T23:26:34",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303177,11 +303177,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T22:55:50",
+        "Hora Validador": "2026-12-03T23:15:51",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303193,11 +303193,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T22:32:17",
+        "Hora Validador": "2026-12-03T23:12:23",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303209,11 +303209,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:05",
+        "Hora Validador": "2026-12-03T23:26:36",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303225,11 +303225,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:01",
+        "Hora Validador": "2026-12-03T23:26:35",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303241,11 +303241,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:04:18",
+        "Hora Validador": "2026-12-03T23:24:14",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303257,11 +303257,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:39",
+        "Hora Validador": "2026-12-03T23:26:39",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303271,13 +303271,13 @@
         "Número do AVL": "57172",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h27min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 2h46min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:01:03",
+        "Hora Validador": "2026-12-03T23:22:04",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303289,11 +303289,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:49",
+        "Hora Validador": "2026-12-03T23:26:19",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303305,11 +303305,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:06",
+        "Hora Validador": "2026-12-03T23:26:10",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303321,11 +303321,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:53",
+        "Hora Validador": "2026-12-03T23:25:58",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303335,13 +303335,13 @@
         "Número do AVL": "57314",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 12h27min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 12h47min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T22:59:02",
+        "Hora Validador": "2026-12-03T23:20:02",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303353,11 +303353,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:50",
+        "Hora Validador": "2026-12-03T23:26:21",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303367,13 +303367,13 @@
         "Número do AVL": "58750",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 26h34min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 26h54min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T22:59:05",
+        "Hora Validador": "2026-12-03T23:19:04",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303385,11 +303385,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:04:14",
+        "Hora Validador": "2026-12-03T23:24:15",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303401,11 +303401,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:47",
+        "Hora Validador": "2026-12-03T23:22:48",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303417,11 +303417,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:01",
+        "Hora Validador": "2026-12-03T23:26:32",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303433,11 +303433,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T22:53:32",
+        "Hora Validador": "2026-12-03T23:20:33",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303449,11 +303449,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:00",
+        "Hora Validador": "2026-12-03T23:26:36",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303469,7 +303469,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303479,13 +303479,13 @@
         "Número do AVL": "568",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h6min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 2h26min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:05",
+        "Hora Validador": "2026-12-03T23:26:06",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303497,11 +303497,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:40",
+        "Hora Validador": "2026-12-03T23:26:15",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303513,11 +303513,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:46",
+        "Hora Validador": "2026-12-03T23:25:47",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303529,11 +303529,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:53",
+        "Hora Validador": "2026-12-03T23:26:24",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303545,11 +303545,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:45",
+        "Hora Validador": "2026-12-03T23:25:46",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303561,11 +303561,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:41",
+        "Hora Validador": "2026-12-03T23:26:17",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303577,11 +303577,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:53",
+        "Hora Validador": "2026-12-03T23:25:54",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303593,11 +303593,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:44",
+        "Hora Validador": "2026-12-03T23:25:45",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303609,11 +303609,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:47",
+        "Hora Validador": "2026-12-03T23:26:18",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303625,11 +303625,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:04",
+        "Hora Validador": "2026-12-03T23:26:05",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303641,11 +303641,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:36",
+        "Hora Validador": "2026-12-03T23:26:37",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303657,11 +303657,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:36",
+        "Hora Validador": "2026-12-03T23:26:34",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303673,11 +303673,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:04",
+        "Hora Validador": "2026-12-03T23:26:05",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303687,13 +303687,13 @@
         "Número do AVL": "549",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 37h53min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 38h12min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:01:46",
+        "Hora Validador": "2026-12-03T23:22:47",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303705,11 +303705,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:44",
+        "Hora Validador": "2026-12-03T23:26:15",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303719,13 +303719,13 @@
         "Número do AVL": "512",
         "Fabricante": "Autopass V2",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 4h58min",
+        "Não Conformidade": "Veículo sem transmissão 5h17min",
         "GPS Status": "1",
         "Hora Validador": "2026-12-03T20:58:38",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303737,11 +303737,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:04",
+        "Hora Validador": "2026-12-03T23:26:35",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303753,11 +303753,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:36",
+        "Hora Validador": "2026-12-03T23:26:37",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303769,11 +303769,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:07:03",
+        "Hora Validador": "2026-12-03T23:26:04",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303785,11 +303785,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:06:25",
+        "Hora Validador": "2026-12-03T23:26:26",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -303805,7 +303805,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -303821,7 +303821,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -303837,7 +303837,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -303853,7 +303853,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -303869,7 +303869,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -303885,7 +303885,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -303901,7 +303901,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -303917,7 +303917,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -303927,13 +303927,13 @@
         "Número do AVL": "94041",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 16h59min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 17h14min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -303949,7 +303949,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -303965,7 +303965,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -303981,7 +303981,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -303991,13 +303991,13 @@
         "Número do AVL": "97718",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h6min",
+        "Não Conformidade": "Veículo sem GPS válido 1h21min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304013,7 +304013,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304029,7 +304029,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304045,7 +304045,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304061,7 +304061,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304077,7 +304077,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304093,7 +304093,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304109,7 +304109,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304119,13 +304119,13 @@
         "Número do AVL": "107354",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 3h56min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 4h11min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304141,7 +304141,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304157,7 +304157,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304167,13 +304167,13 @@
         "Número do AVL": "93420",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "",
+        "Não Conformidade": "Veículo sem GPS válido 1h5min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304189,7 +304189,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304205,7 +304205,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304215,13 +304215,13 @@
         "Número do AVL": "94038",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 10h52min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 11h7min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304237,7 +304237,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304253,7 +304253,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304269,7 +304269,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304285,7 +304285,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304301,7 +304301,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304317,7 +304317,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304333,7 +304333,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304349,7 +304349,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304359,13 +304359,13 @@
         "Número do AVL": "112805",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 11h39min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 11h54min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304381,7 +304381,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304397,7 +304397,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304413,7 +304413,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304429,7 +304429,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304439,13 +304439,13 @@
         "Número do AVL": "93605",
         "Fabricante": "Quanta Duo",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 2h4min",
+        "Não Conformidade": "Veículo sem transmissão 2h19min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304461,7 +304461,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304477,11 +304477,11 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
-        "Linha": "060-JARDIM NOVA ERA - LARANJEIRAS",
+        "Linha": "",
         "Prefixo": "00350",
         "Situação Veículo": "Operando",
         "Número do AVL": "111148",
@@ -304493,11 +304493,11 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
-        "Linha": "060-JARDIM NOVA ERA - LARANJEIRAS",
+        "Linha": "065-ESTAÇÃO CAIEIRAS - SANTA INES",
         "Prefixo": "00351",
         "Situação Veículo": "Operando",
         "Número do AVL": "97310",
@@ -304509,7 +304509,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304525,7 +304525,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304541,7 +304541,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304557,7 +304557,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304573,7 +304573,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304583,13 +304583,13 @@
         "Número do AVL": "97661",
         "Fabricante": "Quanta Duo",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 33h41min",
+        "Não Conformidade": "Veículo sem transmissão 33h56min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304605,7 +304605,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304621,7 +304621,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304631,13 +304631,13 @@
         "Número do AVL": "94064",
         "Fabricante": "Quanta Duo",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 5h53min",
+        "Não Conformidade": "Veículo sem transmissão 6h8min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -304647,17 +304647,17 @@
         "Número do AVL": "97762",
         "Fabricante": "Quanta Duo",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 276h17min",
+        "Não Conformidade": "Veículo sem transmissão 276h32min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
-        "Linha": "310-LAGO AZUL - ESTAÇÃO PARADINHA.",
+        "Linha": "",
         "Prefixo": "00401",
         "Situação Veículo": "Operando",
         "Número do AVL": "116020",
@@ -304669,7 +304669,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304685,7 +304685,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304701,11 +304701,11 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
-        "Linha": "140-ESTAÇÃO DE FRANCO DA ROCHA – PARADINHA",
+        "Linha": "",
         "Prefixo": "00404",
         "Situação Veículo": "Operando",
         "Número do AVL": "97715",
@@ -304717,7 +304717,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304733,7 +304733,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304749,7 +304749,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304759,13 +304759,13 @@
         "Número do AVL": "111923",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 6h36min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 6h51min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304781,7 +304781,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304791,13 +304791,13 @@
         "Número do AVL": "95957",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 22h11min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 22h26min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304813,7 +304813,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304823,13 +304823,13 @@
         "Número do AVL": "94033",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 3h20min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 3h35min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304845,7 +304845,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304861,7 +304861,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304877,7 +304877,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304887,13 +304887,13 @@
         "Número do AVL": "97911",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 2h36min",
+        "Não Conformidade": "Veículo sem GPS válido 2h51min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304909,7 +304909,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304925,7 +304925,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304941,7 +304941,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304957,7 +304957,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304973,7 +304973,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304989,7 +304989,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -304999,13 +304999,13 @@
         "Número do AVL": "97919",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 9h0min",
+        "Não Conformidade": "Veículo sem GPS válido 9h15min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305021,11 +305021,11 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
-        "Linha": "330-ESTAÇÃO FRANCO DA ROCHA - JARDIM LUCIANA",
+        "Linha": "",
         "Prefixo": "00429",
         "Situação Veículo": "Operando",
         "Número do AVL": "97888",
@@ -305037,7 +305037,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305053,7 +305053,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305069,7 +305069,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305081,11 +305081,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-03T23:08:45",
+        "Hora Validador": "2026-12-03T23:23:44",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305101,7 +305101,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305117,7 +305117,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305133,7 +305133,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305149,7 +305149,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305159,17 +305159,17 @@
         "Número do AVL": "97890",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "",
-        "GPS Status": "1",
+        "Não Conformidade": "Veículo sem GPS válido 1h6min",
+        "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
-        "Linha": "120-ESTAÇÃO DE FRANCO DA ROCHA-PARQUE PAULISTA",
+        "Linha": "",
         "Prefixo": "00438",
         "Situação Veículo": "Operando",
         "Número do AVL": "97940",
@@ -305181,7 +305181,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305197,7 +305197,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305213,7 +305213,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305223,13 +305223,13 @@
         "Número do AVL": "97726",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h18min",
+        "Não Conformidade": "Veículo sem GPS válido 1h33min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305245,7 +305245,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305261,7 +305261,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305277,7 +305277,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305293,7 +305293,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305303,13 +305303,13 @@
         "Número do AVL": "94211",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 23h14min",
+        "Não Conformidade": "Veículo sem GPS válido 1h2min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305325,7 +305325,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305341,7 +305341,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305357,7 +305357,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305373,7 +305373,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305389,7 +305389,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305405,7 +305405,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305415,13 +305415,13 @@
         "Número do AVL": "97934",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h23min",
+        "Não Conformidade": "Veículo sem GPS válido 1h38min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305437,7 +305437,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305453,7 +305453,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305469,7 +305469,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305485,7 +305485,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305501,7 +305501,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305517,7 +305517,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305533,7 +305533,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305549,11 +305549,11 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
-        "Linha": "160-ESTAÇÃO DE FRANCO DA ROCHA - JARDIM MONTREAL",
+        "Linha": "",
         "Prefixo": "00464",
         "Situação Veículo": "Operando",
         "Número do AVL": "94032",
@@ -305565,7 +305565,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305581,7 +305581,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305597,7 +305597,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305613,7 +305613,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305629,7 +305629,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305645,7 +305645,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305661,7 +305661,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305677,7 +305677,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305693,7 +305693,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305709,7 +305709,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305725,7 +305725,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305741,7 +305741,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305757,11 +305757,11 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
-        "Linha": "240-ESTAÇÃO DE FRANCO DA ROCHA - MONTE VERDE",
+        "Linha": "",
         "Prefixo": "00478",
         "Situação Veículo": "Operando",
         "Número do AVL": "95999",
@@ -305773,7 +305773,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305789,7 +305789,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305805,7 +305805,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305821,7 +305821,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305837,7 +305837,7 @@
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305847,13 +305847,13 @@
         "Número do AVL": "93376",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 15h35min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 15h50min",
         "GPS Status": "1",
         "Hora Validador": "2026-07-29T22:11:58",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305863,13 +305863,13 @@
         "Número do AVL": "122678",
         "Fabricante": "Quanta Duo",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 3h15min",
+        "Não Conformidade": "Veículo sem transmissão 3h30min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305879,13 +305879,13 @@
         "Número do AVL": "65353",
         "Fabricante": "Prodata V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 9h54min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 10h9min",
         "GPS Status": "1",
         "Hora Validador": "2026-12-03T23:04:16",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305895,13 +305895,13 @@
         "Número do AVL": "97755",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 21h50min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 22h5min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -305911,13 +305911,13 @@
         "Número do AVL": "120489",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 22h51min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 23h6min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá",
@@ -312039,13 +312039,13 @@
         "Número do AVL": "95180",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h54min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 3h8min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312061,7 +312061,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312077,7 +312077,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312093,7 +312093,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312103,13 +312103,13 @@
         "Número do AVL": "109541",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h56min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 3h10min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312125,7 +312125,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312141,7 +312141,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312157,7 +312157,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312173,7 +312173,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312183,13 +312183,13 @@
         "Número do AVL": "97243",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h40min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 2h55min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312199,13 +312199,13 @@
         "Número do AVL": "115715",
         "Fabricante": "Quanta Duo",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 19h5min",
+        "Não Conformidade": "Veículo sem transmissão 19h20min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312221,7 +312221,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312237,7 +312237,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312253,7 +312253,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312269,7 +312269,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312285,7 +312285,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312301,7 +312301,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312317,7 +312317,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312333,7 +312333,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -312349,7 +312349,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312365,7 +312365,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312381,7 +312381,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312397,7 +312397,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312413,7 +312413,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312429,7 +312429,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312445,7 +312445,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312461,7 +312461,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312477,7 +312477,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312493,7 +312493,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312509,7 +312509,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312519,13 +312519,13 @@
         "Número do AVL": "93636",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h47min",
+        "Não Conformidade": "Veículo sem GPS válido 1h0min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312541,7 +312541,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312557,7 +312557,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312573,7 +312573,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312589,7 +312589,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312605,7 +312605,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312621,7 +312621,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312631,13 +312631,13 @@
         "Número do AVL": "97747",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 11h4min",
+        "Não Conformidade": "Veículo sem GPS válido 1h0min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312653,7 +312653,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312669,7 +312669,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312685,7 +312685,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312695,13 +312695,13 @@
         "Número do AVL": "93444",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 9h18min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 9h32min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312717,7 +312717,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312727,13 +312727,13 @@
         "Número do AVL": "93380",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 21h9min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 21h24min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312749,7 +312749,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312765,7 +312765,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312775,13 +312775,13 @@
         "Número do AVL": "97253",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 17h56min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 18h10min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312791,13 +312791,13 @@
         "Número do AVL": "109309",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 23h35min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 23h49min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -312813,7 +312813,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -312829,7 +312829,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -312845,7 +312845,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -312861,7 +312861,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -312877,7 +312877,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -312893,7 +312893,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -312909,7 +312909,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -312925,7 +312925,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -312941,7 +312941,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -312951,13 +312951,13 @@
         "Número do AVL": "95064",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h23min",
+        "Não Conformidade": "Veículo sem GPS válido 1h37min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -312973,7 +312973,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -312989,7 +312989,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313005,7 +313005,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313021,7 +313021,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313037,7 +313037,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313053,7 +313053,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313069,7 +313069,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313085,7 +313085,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313101,7 +313101,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313117,7 +313117,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313128,12 +313128,12 @@
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
         "Não Conformidade": "",
-        "GPS Status": "1",
+        "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313143,13 +313143,13 @@
         "Número do AVL": "97473",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "",
+        "Não Conformidade": "Veículo sem GPS válido 1h0min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313165,7 +313165,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313181,7 +313181,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313197,7 +313197,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313213,7 +313213,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313229,7 +313229,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313245,7 +313245,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313261,7 +313261,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313271,13 +313271,13 @@
         "Número do AVL": "97405",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "",
+        "Não Conformidade": "Veículo sem GPS válido 1h8min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313293,7 +313293,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313309,7 +313309,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313325,7 +313325,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313341,7 +313341,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313357,7 +313357,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313373,7 +313373,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313383,13 +313383,13 @@
         "Número do AVL": "117577",
         "Fabricante": "Quanta Duo",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 14h59min",
+        "Não Conformidade": "Veículo sem transmissão 15h13min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313405,7 +313405,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313421,7 +313421,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313437,7 +313437,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313453,11 +313453,11 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
-        "Linha": "020-HELENA MARIA - VILA YARA",
+        "Linha": "",
         "Prefixo": "00241",
         "Situação Veículo": "Operando",
         "Número do AVL": "97774",
@@ -313469,7 +313469,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313485,7 +313485,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313501,7 +313501,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313517,7 +313517,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313527,13 +313527,13 @@
         "Número do AVL": "93565",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 15h40min",
-        "GPS Status": "1",
+        "Não Conformidade": "Veículo sem processar pontos de controle 15h54min",
+        "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313549,7 +313549,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313565,7 +313565,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313581,7 +313581,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313597,7 +313597,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313613,7 +313613,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313629,7 +313629,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313645,7 +313645,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313661,7 +313661,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313677,7 +313677,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313693,7 +313693,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313709,7 +313709,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313719,13 +313719,13 @@
         "Número do AVL": "93627",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 5h33min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 5h48min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313741,7 +313741,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313757,7 +313757,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313773,7 +313773,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313783,13 +313783,13 @@
         "Número do AVL": "97295",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 17h16min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 17h30min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313805,7 +313805,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313815,13 +313815,13 @@
         "Número do AVL": "116859",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 12h2min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 12h17min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313837,7 +313837,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313847,13 +313847,13 @@
         "Número do AVL": "93607",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 13h24min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 13h38min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313869,7 +313869,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313885,7 +313885,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313895,13 +313895,13 @@
         "Número do AVL": "122667",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h48min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 3h2min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313917,7 +313917,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313933,7 +313933,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313949,7 +313949,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313965,7 +313965,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313981,7 +313981,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -313997,7 +313997,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314013,7 +314013,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314029,7 +314029,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314045,7 +314045,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314061,7 +314061,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314077,7 +314077,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314093,7 +314093,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314109,7 +314109,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314125,7 +314125,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314141,7 +314141,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314151,13 +314151,13 @@
         "Número do AVL": "112440",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h24min",
+        "Não Conformidade": "Veículo sem GPS válido 1h38min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314173,7 +314173,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314189,7 +314189,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314205,7 +314205,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314221,7 +314221,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314237,7 +314237,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314253,7 +314253,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314269,7 +314269,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314285,7 +314285,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314301,7 +314301,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314317,7 +314317,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314333,7 +314333,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314349,7 +314349,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314365,7 +314365,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314381,7 +314381,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314391,13 +314391,13 @@
         "Número do AVL": "97260",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "",
-        "GPS Status": "1",
+        "Não Conformidade": "Veículo sem GPS válido 1h3min",
+        "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314413,7 +314413,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314429,7 +314429,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314445,7 +314445,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314461,7 +314461,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314471,13 +314471,13 @@
         "Número do AVL": "97288",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "",
-        "GPS Status": "1",
+        "Não Conformidade": "Veículo sem GPS válido 1h7min",
+        "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314493,7 +314493,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314509,7 +314509,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314525,7 +314525,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314535,13 +314535,13 @@
         "Número do AVL": "97246",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h14min",
+        "Não Conformidade": "Veículo sem GPS válido 1h28min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314551,13 +314551,13 @@
         "Número do AVL": "97742",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h18min",
+        "Não Conformidade": "Veículo sem GPS válido 1h33min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314573,7 +314573,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314589,7 +314589,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314605,7 +314605,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314621,7 +314621,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314637,7 +314637,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314653,7 +314653,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314669,7 +314669,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314679,13 +314679,13 @@
         "Número do AVL": "97292",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 14h16min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 14h30min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314695,13 +314695,13 @@
         "Número do AVL": "95959",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h15min",
+        "Não Conformidade": "Veículo sem GPS válido 1h29min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314717,7 +314717,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314733,7 +314733,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314742,14 +314742,14 @@
         "Situação Veículo": "Operando",
         "Número do AVL": "109310",
         "Fabricante": "Quanta Duo",
-        "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h11min",
+        "Status": "Com Comunicação",
+        "Não Conformidade": "",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314765,7 +314765,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314781,7 +314781,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314797,7 +314797,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314813,7 +314813,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314829,7 +314829,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314845,7 +314845,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314861,7 +314861,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314871,13 +314871,13 @@
         "Número do AVL": "97734",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 4h0min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 4h14min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314887,13 +314887,13 @@
         "Número do AVL": "97459",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "",
-        "GPS Status": "1",
+        "Não Conformidade": "Veículo sem GPS válido 1h2min",
+        "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314909,7 +314909,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314925,7 +314925,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314941,7 +314941,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314957,7 +314957,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314973,7 +314973,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314983,13 +314983,13 @@
         "Número do AVL": "97241",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 2h53min",
+        "Não Conformidade": "Veículo sem GPS válido 3h7min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -314999,13 +314999,13 @@
         "Número do AVL": "97420",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h11min",
+        "Não Conformidade": "Veículo sem GPS válido 1h25min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -315021,7 +315021,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -315037,7 +315037,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -315047,13 +315047,13 @@
         "Número do AVL": "93569",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 13h57min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 14h11min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -315069,7 +315069,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -315085,7 +315085,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -315101,7 +315101,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -315117,7 +315117,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -315127,13 +315127,13 @@
         "Número do AVL": "97462",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h4min",
-        "GPS Status": "1",
+        "Não Conformidade": "Veículo sem GPS válido 1h18min",
+        "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -315149,11 +315149,11 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
-        "Linha": "022-MUNHÓZ JR - VILA YARA",
+        "Linha": "",
         "Prefixo": "00417",
         "Situação Veículo": "Operando",
         "Número do AVL": "97943",
@@ -315165,7 +315165,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -315181,7 +315181,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -315197,7 +315197,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Osasco",
@@ -315213,7 +315213,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315229,7 +315229,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315245,7 +315245,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315261,7 +315261,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315271,13 +315271,13 @@
         "Número do AVL": "93659",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h46min",
+        "Não Conformidade": "Veículo sem GPS válido 2h0min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315293,7 +315293,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315303,13 +315303,13 @@
         "Número do AVL": "93580",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 12h38min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 12h53min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315319,13 +315319,13 @@
         "Número do AVL": "94005",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 7h58min",
+        "Não Conformidade": "Veículo sem GPS válido 8h12min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315341,7 +315341,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315357,7 +315357,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315373,7 +315373,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315389,7 +315389,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315399,13 +315399,13 @@
         "Número do AVL": "93363",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 11h21min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 11h36min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315421,7 +315421,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315437,7 +315437,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315453,7 +315453,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315463,13 +315463,13 @@
         "Número do AVL": "93564",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h30min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 2h44min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315485,7 +315485,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315501,7 +315501,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315517,7 +315517,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315527,13 +315527,13 @@
         "Número do AVL": "93793",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 17h6min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 17h20min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315543,13 +315543,13 @@
         "Número do AVL": "97244",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "",
-        "GPS Status": "1",
+        "Não Conformidade": "Veículo sem GPS válido 1h8min",
+        "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315565,7 +315565,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315575,13 +315575,13 @@
         "Número do AVL": "93611",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 8h25min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 8h39min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315597,7 +315597,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315607,13 +315607,13 @@
         "Número do AVL": "93705",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 12h34min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 12h49min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315629,7 +315629,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315639,13 +315639,13 @@
         "Número do AVL": "94044",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h10min",
+        "Não Conformidade": "Veículo sem GPS válido 1h25min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315661,7 +315661,7 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     },
     {
         "Segmento": "Urubupungá Municipal Santana",
@@ -315677,6 +315677,6 @@
         "Empresa": "AVUL",
         "Data": "03/12/2026",
         "Hora": "23h",
-        "Hora_Extracao": "23h12"
+        "Hora_Extracao": "23h27"
     }
 ]
