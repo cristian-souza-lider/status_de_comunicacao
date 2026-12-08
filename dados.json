@@ -13661,7 +13661,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13677,7 +13677,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13693,7 +13693,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13709,7 +13709,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13725,7 +13725,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13735,13 +13735,13 @@
         "Número do AVL": "97920",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "",
+        "Não Conformidade": "Veículo sem GPS válido 1h0min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13757,7 +13757,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13773,7 +13773,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13783,13 +13783,13 @@
         "Número do AVL": "94041",
         "Fabricante": "Quanta Duo",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 3h55min",
+        "Não Conformidade": "Veículo sem transmissão 4h10min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13799,13 +13799,13 @@
         "Número do AVL": "97905",
         "Fabricante": "Quanta Duo",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 73h23min",
+        "Não Conformidade": "Veículo sem transmissão 73h38min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13821,7 +13821,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13837,7 +13837,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13853,7 +13853,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13863,17 +13863,17 @@
         "Número do AVL": "97906",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "",
+        "Não Conformidade": "Veículo sem GPS válido 1h10min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
-        "Linha": "010-VERA TEREZA - VILA ROSINA",
+        "Linha": "075-VERA TEREZA - MORRO GRANDE(AJOÁ)",
         "Prefixo": "00320",
         "Situação Veículo": "Operando",
         "Número do AVL": "94071",
@@ -13885,7 +13885,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13895,13 +13895,13 @@
         "Número do AVL": "97955",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 11h39min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 11h54min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13917,7 +13917,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13933,7 +13933,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13949,7 +13949,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13965,7 +13965,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13981,7 +13981,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -13997,7 +13997,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14007,13 +14007,13 @@
         "Número do AVL": "93420",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h43min",
+        "Não Conformidade": "Veículo sem GPS válido 1h58min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14023,13 +14023,13 @@
         "Número do AVL": "97895",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 20h10min",
-        "GPS Status": "1",
+        "Não Conformidade": "Veículo sem GPS válido 1h4min",
+        "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14045,7 +14045,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14061,7 +14061,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14077,7 +14077,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14093,7 +14093,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14109,7 +14109,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14125,7 +14125,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14141,7 +14141,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14151,13 +14151,13 @@
         "Número do AVL": "94287",
         "Fabricante": "Quanta Duo",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 16h18min",
+        "Não Conformidade": "Veículo sem transmissão 16h33min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14167,13 +14167,13 @@
         "Número do AVL": "94092",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h52min",
+        "Não Conformidade": "Veículo sem GPS válido 2h7min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14189,7 +14189,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14199,13 +14199,13 @@
         "Número do AVL": "112805",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h6min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 2h21min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14221,7 +14221,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14237,7 +14237,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14247,13 +14247,13 @@
         "Número do AVL": "107206",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 11h0min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 11h15min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14269,7 +14269,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14285,7 +14285,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14301,7 +14301,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14311,13 +14311,13 @@
         "Número do AVL": "97762",
         "Fabricante": "Quanta Duo",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 374h47min",
+        "Não Conformidade": "Veículo sem transmissão 375h2min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14333,7 +14333,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14349,7 +14349,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14359,13 +14359,13 @@
         "Número do AVL": "97310",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 3h44min",
+        "Não Conformidade": "Veículo sem GPS válido 3h59min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14381,7 +14381,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14397,7 +14397,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14407,13 +14407,13 @@
         "Número do AVL": "97592",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 4h1min",
+        "Não Conformidade": "Veículo sem GPS válido 4h16min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14429,7 +14429,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14445,7 +14445,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14461,7 +14461,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14477,7 +14477,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Caieiras",
@@ -14493,7 +14493,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14503,13 +14503,13 @@
         "Número do AVL": "116020",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h51min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 3h6min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14519,13 +14519,13 @@
         "Número do AVL": "121840",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 3h27min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 3h42min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14541,7 +14541,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14557,7 +14557,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14573,7 +14573,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14589,7 +14589,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14605,7 +14605,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14621,7 +14621,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14637,7 +14637,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14647,13 +14647,13 @@
         "Número do AVL": "94033",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 5h48min",
+        "Não Conformidade": "",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14669,7 +14669,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14685,7 +14685,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14701,7 +14701,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14717,7 +14717,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14733,7 +14733,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14743,17 +14743,17 @@
         "Número do AVL": "97916",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 15h59min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 16h14min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
-        "Linha": "110-JARDIM LUCIANA - ESTAÇÃO DE FRANCO DA ROCHA",
+        "Linha": "350-ESTAÇÃO FRANCO DA ROCHA - JD. PRETÓRIA ALTO",
         "Prefixo": "00422",
         "Situação Veículo": "Operando",
         "Número do AVL": "97945",
@@ -14765,7 +14765,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14781,7 +14781,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14797,7 +14797,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14813,7 +14813,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14823,13 +14823,13 @@
         "Número do AVL": "97923",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h22min",
+        "Não Conformidade": "Veículo sem GPS válido 1h37min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14845,7 +14845,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14855,13 +14855,13 @@
         "Número do AVL": "97888",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h9min",
+        "Não Conformidade": "Veículo sem GPS válido 1h24min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14871,13 +14871,13 @@
         "Número do AVL": "97936",
         "Fabricante": "Quanta Duo",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h59min",
+        "Não Conformidade": "Veículo sem transmissão 2h14min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14893,7 +14893,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14905,11 +14905,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:20:38",
+        "Hora Validador": "2026-12-08T01:40:39",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14925,7 +14925,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14941,7 +14941,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14957,7 +14957,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14973,7 +14973,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -14983,13 +14983,13 @@
         "Número do AVL": "97890",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 2h33min",
+        "Não Conformidade": "Veículo sem GPS válido 2h48min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15005,7 +15005,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15021,7 +15021,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15037,7 +15037,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15053,7 +15053,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15063,13 +15063,13 @@
         "Número do AVL": "97953",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h56min",
+        "Não Conformidade": "Veículo sem GPS válido 2h11min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15085,7 +15085,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15095,13 +15095,13 @@
         "Número do AVL": "97910",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 8h58min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 9h13min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15111,13 +15111,13 @@
         "Número do AVL": "114990",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 6h0min",
+        "Não Conformidade": "Veículo sem GPS válido 6h15min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15128,12 +15128,12 @@
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
         "Não Conformidade": "",
-        "GPS Status": "1",
+        "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15149,7 +15149,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15165,7 +15165,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15181,7 +15181,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15197,7 +15197,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15213,7 +15213,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15229,11 +15229,11 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
-        "Linha": "220-ESTAÇÃO DE FRANCO DA ROCHA - PARQUE VITÓRIA",
+        "Linha": "190-JD. BANDEIRANTES - ESTAÇÃO FRANCO DA ROCHA",
         "Prefixo": "00455",
         "Situação Veículo": "Operando",
         "Número do AVL": "97738",
@@ -15245,7 +15245,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15261,7 +15261,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15271,13 +15271,13 @@
         "Número do AVL": "97935",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h18min",
+        "Não Conformidade": "Veículo sem GPS válido 1h33min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15293,7 +15293,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15309,7 +15309,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15325,7 +15325,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15341,7 +15341,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15351,13 +15351,13 @@
         "Número do AVL": "112806",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h40min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 2h55min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15367,13 +15367,13 @@
         "Número do AVL": "94032",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h42min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 2h57min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15383,13 +15383,13 @@
         "Número do AVL": "97755",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 2h29min",
+        "Não Conformidade": "Veículo sem GPS válido 2h44min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15405,11 +15405,11 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
-        "Linha": "120-ESTAÇÃO DE FRANCO DA ROCHA-PARQUE PAULISTA",
+        "Linha": "250-ESTAÇÃO DE FRANCO DA ROCHA - LAGO AZUL ALTO",
         "Prefixo": "00467",
         "Situação Veículo": "Operando",
         "Número do AVL": "121846",
@@ -15421,7 +15421,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15431,13 +15431,13 @@
         "Número do AVL": "97926",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 1h25min",
+        "Não Conformidade": "Veículo sem GPS válido 1h40min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15453,7 +15453,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15469,7 +15469,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15479,13 +15479,13 @@
         "Número do AVL": "109337",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 11h27min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 11h42min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15501,7 +15501,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15511,13 +15511,13 @@
         "Número do AVL": "96720",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 2h4min",
+        "Não Conformidade": "Veículo sem GPS válido 2h19min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15533,7 +15533,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15543,13 +15543,13 @@
         "Número do AVL": "94058",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 12h29min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 12h44min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15565,7 +15565,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15581,7 +15581,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15597,7 +15597,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15613,11 +15613,11 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
-        "Linha": "240-ESTAÇÃO DE FRANCO DA ROCHA - MONTE VERDE",
+        "Linha": "210-ESTAÇÃO DE FRANCO DA ROCHA - PQ VITÓRIA-V. RAMOS",
         "Prefixo": "00480",
         "Situação Veículo": "Operando",
         "Número do AVL": "93462",
@@ -15629,7 +15629,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15639,13 +15639,13 @@
         "Número do AVL": "122757",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h12min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 2h27min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15661,7 +15661,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15671,13 +15671,13 @@
         "Número do AVL": "97947",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 28h50min",
+        "Não Conformidade": "Veículo sem GPS válido 1h2min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15687,13 +15687,13 @@
         "Número do AVL": "97919",
         "Fabricante": "Quanta Duo",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 37h21min",
+        "Não Conformidade": "Veículo sem transmissão 37h36min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15703,13 +15703,13 @@
         "Número do AVL": "97726",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 3h51min",
+        "Não Conformidade": "Veículo sem GPS válido 4h6min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15719,13 +15719,13 @@
         "Número do AVL": "97934",
         "Fabricante": "Quanta Duo",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem GPS válido 5h50min",
+        "Não Conformidade": "Veículo sem GPS válido 6h5min",
         "GPS Status": "0",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15735,13 +15735,13 @@
         "Número do AVL": "65353",
         "Fabricante": "Prodata V2",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 80h5min",
+        "Não Conformidade": "Veículo sem transmissão 80h21min",
         "GPS Status": "1",
         "Hora Validador": "2026-12-04T17:33:16",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Cidade de Caieiras - Municipal Franco da Rocha",
@@ -15751,13 +15751,13 @@
         "Número do AVL": "120489",
         "Fabricante": "Quanta Duo",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 68h32min",
+        "Não Conformidade": "Veículo sem transmissão 68h47min",
         "GPS Status": "1",
         "Hora Validador": "",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Urubupungá Municipal Cajamar",
@@ -18935,13 +18935,13 @@
         "Número do AVL": "58562",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h20min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 2h30min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:29",
+        "Hora Validador": "2026-12-08T01:51:33",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -18953,11 +18953,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:31:19",
+        "Hora Validador": "2026-12-08T01:51:20",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -18969,11 +18969,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:34:38",
+        "Hora Validador": "2026-12-08T01:51:42",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -18985,11 +18985,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:27",
+        "Hora Validador": "2026-12-08T01:51:55",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -18999,13 +18999,13 @@
         "Número do AVL": "55092",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 19h21min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 19h31min",
         "GPS Status": "1",
         "Hora Validador": "2026-12-08T00:59:05",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19017,11 +19017,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:02",
+        "Hora Validador": "2026-12-08T01:52:00",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19031,13 +19031,13 @@
         "Número do AVL": "59244",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 4h56min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 5h7min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:13",
+        "Hora Validador": "2026-12-08T01:52:13",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19047,13 +19047,13 @@
         "Número do AVL": "54913",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 13h54min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 14h4min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:04",
+        "Hora Validador": "2026-12-08T01:52:05",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19063,13 +19063,13 @@
         "Número do AVL": "59633",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 3h2min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 3h13min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:31:59",
+        "Hora Validador": "2026-12-08T01:52:04",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19081,11 +19081,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:17",
+        "Hora Validador": "2026-12-08T01:51:16",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19097,11 +19097,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:40:54",
+        "Hora Validador": "2026-12-08T01:51:55",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19111,13 +19111,13 @@
         "Número do AVL": "57787",
         "Fabricante": "Autopass V2",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 9h33min",
+        "Não Conformidade": "Veículo sem transmissão 9h43min",
         "GPS Status": "1",
         "Hora Validador": "2026-12-07T16:08:41",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19129,11 +19129,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:23",
+        "Hora Validador": "2026-12-08T01:51:50",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19145,11 +19145,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:31:53",
+        "Hora Validador": "2026-12-08T01:51:53",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19161,11 +19161,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:18",
+        "Hora Validador": "2026-12-08T01:51:17",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19177,11 +19177,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:12",
+        "Hora Validador": "2026-12-08T01:51:12",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19193,11 +19193,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:08",
+        "Hora Validador": "2026-12-08T01:52:07",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19207,13 +19207,13 @@
         "Número do AVL": "57723",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 16h12min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 16h23min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:07",
+        "Hora Validador": "2026-12-08T01:52:11",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19225,11 +19225,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:04",
+        "Hora Validador": "2026-12-08T01:52:05",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19241,11 +19241,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:07",
+        "Hora Validador": "2026-12-08T01:52:07",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19255,13 +19255,13 @@
         "Número do AVL": "59161",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 8h46min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 8h56min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:09",
+        "Hora Validador": "2026-12-08T01:52:10",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19273,11 +19273,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:05",
+        "Hora Validador": "2026-12-08T01:52:05",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19287,13 +19287,13 @@
         "Número do AVL": "57275",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 4h44min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 4h54min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:13",
+        "Hora Validador": "2026-12-08T01:51:12",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19303,13 +19303,13 @@
         "Número do AVL": "57987",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 15h3min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 15h13min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:46",
+        "Hora Validador": "2026-12-08T01:51:49",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19321,11 +19321,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:31:51",
+        "Hora Validador": "2026-12-08T01:51:51",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19341,7 +19341,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19353,11 +19353,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:31:55",
+        "Hora Validador": "2026-12-08T01:51:56",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19369,11 +19369,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:12",
+        "Hora Validador": "2026-12-08T01:51:18",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19385,11 +19385,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:16",
+        "Hora Validador": "2026-12-08T01:51:16",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19405,7 +19405,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19417,11 +19417,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:02",
+        "Hora Validador": "2026-12-08T01:52:02",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19433,11 +19433,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:14",
+        "Hora Validador": "2026-12-08T01:51:19",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19449,11 +19449,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:12",
+        "Hora Validador": "2026-12-08T01:52:13",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19463,13 +19463,13 @@
         "Número do AVL": "58315",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 53h20min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 53h31min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:13",
+        "Hora Validador": "2026-12-08T01:51:13",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19479,13 +19479,13 @@
         "Número do AVL": "56749",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 5h17min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 5h28min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:05",
+        "Hora Validador": "2026-12-08T01:52:06",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19497,11 +19497,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:22",
+        "Hora Validador": "2026-12-08T01:51:22",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19511,13 +19511,13 @@
         "Número do AVL": "57266",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 3h57min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 4h7min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:01",
+        "Hora Validador": "2026-12-08T01:52:01",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19529,11 +19529,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:30:16",
+        "Hora Validador": "2026-12-08T01:51:23",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19545,11 +19545,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:07",
+        "Hora Validador": "2026-12-08T01:52:08",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19561,11 +19561,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:27",
+        "Hora Validador": "2026-12-08T01:51:26",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19577,11 +19577,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:09",
+        "Hora Validador": "2026-12-08T01:52:09",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19593,11 +19593,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:05",
+        "Hora Validador": "2026-12-08T01:52:05",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19609,11 +19609,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:13",
+        "Hora Validador": "2026-12-08T01:51:12",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19625,11 +19625,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:31:59",
+        "Hora Validador": "2026-12-08T01:51:59",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19641,11 +19641,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:05",
+        "Hora Validador": "2026-12-08T01:52:05",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19657,11 +19657,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:20",
+        "Hora Validador": "2026-12-08T01:51:25",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19671,13 +19671,13 @@
         "Número do AVL": "57229",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h0min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 2h11min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:05",
+        "Hora Validador": "2026-12-08T01:52:05",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19689,27 +19689,27 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:06",
+        "Hora Validador": "2026-12-08T01:52:08",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
-        "Linha": "216TRO-FCO. MORATO (Jd. Alegria)-FRANCO DA ROCHA (centro)",
+        "Linha": "426TRO-FRANCO DA ROCHA(centro) - CAJAMAR(Polvilho)",
         "Prefixo": "22172",
         "Situação Veículo": "Operando",
         "Número do AVL": "59993",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "",
+        "Não Conformidade": "Veículo sem processar pontos de controle 2h7min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:31:55",
+        "Hora Validador": "2026-12-08T01:51:56",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19721,11 +19721,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:33",
+        "Hora Validador": "2026-12-08T01:50:31",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19737,11 +19737,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:03",
+        "Hora Validador": "2026-12-08T01:52:03",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19751,13 +19751,13 @@
         "Número do AVL": "58750",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 78h11min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 78h22min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:32:13",
+        "Hora Validador": "2026-12-08T01:51:11",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19767,13 +19767,13 @@
         "Número do AVL": "484",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h56min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 3h6min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:30:58",
+        "Hora Validador": "2026-12-08T01:52:00",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19789,7 +19789,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19801,11 +19801,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:40:49",
+        "Hora Validador": "2026-12-08T01:51:49",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19817,11 +19817,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:31:10",
+        "Hora Validador": "2026-12-08T01:52:11",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19831,13 +19831,13 @@
         "Número do AVL": "540",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 4h43min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 4h53min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:30:24",
+        "Hora Validador": "2026-12-08T01:42:25",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19853,7 +19853,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19863,13 +19863,13 @@
         "Número do AVL": "568",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h52min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 3h2min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:03",
+        "Hora Validador": "2026-12-08T01:51:03",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19879,13 +19879,13 @@
         "Número do AVL": "542",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 4h40min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 4h50min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:18",
+        "Hora Validador": "2026-12-08T01:51:18",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19897,11 +19897,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:44",
+        "Hora Validador": "2026-12-08T01:51:44",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19911,13 +19911,13 @@
         "Número do AVL": "491",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 60h52min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 61h3min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:38:56",
+        "Hora Validador": "2026-12-08T01:50:57",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19927,13 +19927,13 @@
         "Número do AVL": "550",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 16h31min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 16h41min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:35:22",
+        "Hora Validador": "2026-12-08T01:51:23",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19945,11 +19945,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:09",
+        "Hora Validador": "2026-12-08T01:51:20",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19961,11 +19961,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:19",
+        "Hora Validador": "2026-12-08T01:51:19",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19977,11 +19977,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:09",
+        "Hora Validador": "2026-12-08T01:52:09",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -19993,11 +19993,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:11",
+        "Hora Validador": "2026-12-08T01:52:11",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -20009,11 +20009,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:04",
+        "Hora Validador": "2026-12-08T01:52:05",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -20025,11 +20025,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:18",
+        "Hora Validador": "2026-12-08T01:51:19",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -20045,7 +20045,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -20057,11 +20057,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:39:04",
+        "Hora Validador": "2026-12-08T01:52:05",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -20071,13 +20071,13 @@
         "Número do AVL": "549",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h25min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 2h35min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:40:51",
+        "Hora Validador": "2026-12-08T01:51:52",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -20089,11 +20089,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:22",
+        "Hora Validador": "2026-12-08T01:51:22",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -20103,13 +20103,13 @@
         "Número do AVL": "512",
         "Fabricante": "Autopass V2",
         "Status": "Com Comunicação",
-        "Não Conformidade": "Veículo sem processar pontos de controle 2h3min",
+        "Não Conformidade": "Veículo sem processar pontos de controle 2h14min",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:00",
+        "Hora Validador": "2026-12-08T01:52:01",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -20121,11 +20121,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:40:55",
+        "Hora Validador": "2026-12-08T01:50:55",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -20137,11 +20137,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:00",
+        "Hora Validador": "2026-12-08T01:52:01",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -20153,11 +20153,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:00",
+        "Hora Validador": "2026-12-08T01:52:00",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -20169,11 +20169,11 @@
         "Status": "Com Comunicação",
         "Não Conformidade": "",
         "GPS Status": "1",
-        "Hora Validador": "2026-12-08T01:41:13",
+        "Hora Validador": "2026-12-08T01:51:13",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -20183,13 +20183,13 @@
         "Número do AVL": "57702",
         "Fabricante": "Autopass V2",
         "Status": "Sem Comunicação",
-        "Não Conformidade": "Veículo sem transmissão 83h35min",
+        "Não Conformidade": "Veículo sem transmissão 83h45min",
         "GPS Status": "1",
         "Hora Validador": "2026-12-04T14:06:58",
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Viação Cidade Caieiras",
@@ -20205,7 +20205,7 @@
         "Empresa": "VCCL",
         "Data": "08/12/2026",
         "Hora": "01h",
-        "Hora_Extracao": "01h42"
+        "Hora_Extracao": "01h56"
     },
     {
         "Segmento": "Urubupungá",
