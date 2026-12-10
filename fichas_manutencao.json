@@ -1,1 +1,26 @@
-[]
+[
+    {
+        "id": 1796878853949,
+        "veiculo": "20111",
+        "data_abertura": "10/12/2026",
+        "hora_abertura": "01h",
+        "data_fechamento": null,
+        "hora_fechamento": null
+    },
+    {
+        "id": 1796878858828,
+        "veiculo": "00413",
+        "data_abertura": "10/12/2026",
+        "hora_abertura": "01h",
+        "data_fechamento": null,
+        "hora_fechamento": null
+    },
+    {
+        "id": 1796891610341,
+        "veiculo": "20716",
+        "data_abertura": "10/12/2026",
+        "hora_abertura": "05h",
+        "data_fechamento": null,
+        "hora_fechamento": null
+    }
+]
