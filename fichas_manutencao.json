@@ -6,5 +6,13 @@
         "hora_abertura": "01h",
         "data_fechamento": null,
         "hora_fechamento": null
+    },
+    {
+        "id": 1796878858828,
+        "veiculo": "00413",
+        "data_abertura": "10/12/2026",
+        "hora_abertura": "01h",
+        "data_fechamento": null,
+        "hora_fechamento": null
     }
 ]
